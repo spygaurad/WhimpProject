@@ -10,14 +10,7 @@ __pycache__/
 logs/
 results/
 
-# Not part of this submission. Only the three WHIMP methods (whimp_wedge, whimp_budget,
-# whimp_paper) and their exact references are submitted.
-src/whimp_tree_merge.cpp
-src/pairs_graphblas.cpp
-src/pairs_graphblas.h
-src/exact_combblas.cpp
-jobs/combblas.slurm
-scripts/to_mtx.sh
+# Plotting and CSV helpers (not needed to run the code)
 scripts/plots.py
 scripts/plot_*.py
 scripts/collect.py

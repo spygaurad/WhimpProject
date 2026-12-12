@@ -1,0 +1,44 @@
+# Build output
+bin/
+bin-dev/
+prepare_big
+*.o
+__pycache__/
+*.pyc
+
+# Run output: logs and result files (several GB). The numbers are in EXPERIMENTS_REPORT.md.
+logs/
+results/
+
+# Not part of this submission. Only the three WHIMP methods (whimp_wedge, whimp_budget,
+# whimp_paper) and their exact references are submitted.
+src/whimp_tree_merge.cpp
+src/pairs_graphblas.cpp
+src/pairs_graphblas.h
+src/exact_combblas.cpp
+jobs/combblas.slurm
+scripts/to_mtx.sh
+scripts/plots.py
+scripts/plot_*.py
+scripts/collect.py
+scripts/collect_paper.py
+
+# Input graphs (download from SNAP, see README)
+*.txt.gz
+*.mtx
+
+# Run output written outside results/ (e.g. the README example writes out/)
+out/
+*.rank*.txt
+*.recall
+*.eval
+slurm-*.out
+core
+core.*
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
